@@ -1,0 +1,4 @@
+body { font-family: Inter, ui-sans-serif, system-ui, sans-serif; color: #101416; background: #f2f1eb; }
+.editor-styles-wrapper { padding: 32px; }
+.editor-styles-wrapper h1, .editor-styles-wrapper h2, .editor-styles-wrapper h3 { font-family: "Arial Narrow", Arial, sans-serif; font-weight: 800; letter-spacing: -.04em; line-height: 1; }
+.editor-styles-wrapper a { color: #087b8f; }

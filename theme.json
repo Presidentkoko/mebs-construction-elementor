@@ -1,0 +1,38 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "820px",
+      "wideSize": "1240px"
+    },
+    "color": {
+      "palette": [
+        { "slug": "ink", "name": "MEBS Ink", "color": "#101416" },
+        { "slug": "concrete", "name": "Concrete", "color": "#f2f1eb" },
+        { "slug": "lime", "name": "MEBS Lime", "color": "#d9ff38" },
+        { "slug": "cyan", "name": "Blueprint Cyan", "color": "#10b9d6" },
+        { "slug": "white", "name": "White", "color": "#ffffff" }
+      ]
+    },
+    "typography": {
+      "fluid": true,
+      "fontFamilies": [
+        { "slug": "body", "name": "System Sans", "fontFamily": "Inter, ui-sans-serif, system-ui, sans-serif" },
+        { "slug": "display", "name": "MEBS Display", "fontFamily": "Arial Narrow, Roboto Condensed, Arial, sans-serif" }
+      ]
+    },
+    "spacing": {
+      "units": ["px", "rem", "%", "vw", "vh"]
+    }
+  },
+  "styles": {
+    "color": { "background": "#f2f1eb", "text": "#101416" },
+    "typography": { "fontFamily": "var(--wp--preset--font-family--body)", "lineHeight": "1.65" },
+    "elements": {
+      "heading": { "typography": { "fontFamily": "var(--wp--preset--font-family--display)", "fontWeight": "800", "lineHeight": "1" } },
+      "link": { "color": { "text": "#087b8f" } }
+    }
+  }
+}

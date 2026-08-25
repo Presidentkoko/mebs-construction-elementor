@@ -1,0 +1,17 @@
+/*
+Theme Name: MEBS Construction
+Theme URI: https://www.facebook.com/profile.php?id=61554116499354
+Author: Custom WordPress Development
+Author URI: https://www.facebook.com/profile.php?id=61554116499354
+Description: A cinematic, accessible, conversion-focused custom theme for MEBS Construction.
+Version: 1.1.1
+Requires at least: 6.4
+Tested up to: 6.8
+Requires PHP: 8.0
+Text Domain: mebs-construction
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Tags: custom-logo, custom-menu, featured-images, threaded-comments, translation-ready, accessibility-ready, full-width-template
+*/
+
+/* The production stylesheet is enqueued from assets/css/main.css. */
