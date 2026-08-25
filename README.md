@@ -1,6 +1,6 @@
 # MEBS Construction WordPress Theme
 
-Version 1.1.1 — production-ready custom classic theme for WordPress 6.4+ and PHP 8.0+.
+Version 1.1.2 — production-ready custom classic theme for WordPress 6.4+ and PHP 8.0+.
 
 ## Verified business source
 
@@ -38,7 +38,107 @@ No plugin is required for the theme’s built-in templates. ACF is not used. Wor
 
 Elementor is optional and is deliberately not bundled inside the theme. Install it separately from Plugins → Add New so WordPress can update it safely.
 
-**[Open the detailed illustrated Elementor guide](ELEMENTOR-README.md)** — includes 16 original diagrams, an MEBS homepage recipe, responsive setup, Theme Builder instructions, publishing checks, and troubleshooting.
+The complete instructions and pictures are included directly below. A second, expanded copy is available in **[ELEMENTOR-README.md](ELEMENTOR-README.md)** for anyone who wants a standalone Elementor manual.
+
+### Illustrated Elementor walkthrough
+
+#### 1. Install and activate Elementor
+
+Go to **Plugins → Add New Plugin**, search for **Elementor Website Builder**, click **Install Now**, and then **Activate**.
+
+![Install and activate Elementor](docs/elementor/01-install-elementor.svg)
+
+#### 2. Open the page
+
+Go to **Pages**, hover over Home or another page, and select **Edit with Elementor**. To make Home the website homepage, also select it under **Settings → Reading → A static page**.
+
+![Open a WordPress page with Elementor](docs/elementor/02-open-page.svg)
+
+#### 3. Choose the page layout
+
+Open **Page Settings** from the editor's gear icon. Choose **Elementor Full Width** to keep the MEBS header and footer while Elementor controls the content. Choose **Elementor Canvas** only when the page should have no theme header or footer.
+
+![Choose Elementor Full Width](docs/elementor/03-page-layout.svg)
+
+#### 4. Understand the editor
+
+The left panel contains widgets and their settings. The right side is the live page. Click an element to edit it or drag a widget from the panel into the page.
+
+![Elementor editor panel and canvas](docs/elementor/04-editor-anatomy.svg)
+
+#### 5. Create the structure with containers
+
+Add one container for each major section. Configure direction, content width, minimum height, gap, and padding. A two-column container works well for a desktop hero; change it to a vertical column on mobile.
+
+![Build a hero using Elementor containers](docs/elementor/05-add-container.svg)
+
+#### 6. Add widgets
+
+Drag Heading, Text Editor, Image, Button, and Icon widgets into the containers. Use one H1 on each page, H2 for major sections, and H3 for cards.
+
+![Add Elementor widgets to the page](docs/elementor/06-add-widgets.svg)
+
+#### 7. Edit content and styles
+
+Use **Content** for words, images, and links; **Style** for colors and typography; and **Advanced** for spacing, width, positioning, and responsive controls. Prefer container padding and gap over negative margins.
+
+![Edit Elementor Content, Style, and Advanced settings](docs/elementor/07-style-controls.svg)
+
+#### 8. Build the MEBS homepage in this order
+
+Use **Hero → Trust metrics → Services → Featured projects → Process → Testimonials → Service areas → Closing CTA**. This creates a clear path from the main promise to project proof and the quotation action.
+
+![Recommended MEBS homepage structure](docs/elementor/08-homepage-map.svg)
+
+#### 9. Set the MEBS global colors
+
+Open **Elementor menu → Site Settings → Global Colors** and add Ink `#101416`, Concrete `#F2F1EB`, MEBS Lime `#D9FF38`, Blueprint Cyan `#10B9D6`, and White `#FFFFFF`. Assign these global colors to widgets instead of entering individual hex values repeatedly.
+
+![Configure MEBS global colors](docs/elementor/09-global-colors.svg)
+
+#### 10. Set global typography
+
+Open **Site Settings → Global Fonts**. Use the theme's fast system-font hierarchy for Primary, Secondary, Text, and Accent styles. Check real line breaks instead of forcing text into fixed-height boxes.
+
+![Configure Elementor global typography](docs/elementor/10-global-fonts.svg)
+
+#### 11. Adjust tablet and mobile
+
+Use the device selector in the top bar. Set desktop values first, then override only what needs to change for tablet and mobile. Check container direction, item order, heading size, padding, image crop, button wrapping, and horizontal overflow.
+
+![Edit the MEBS mobile layout](docs/elementor/11-responsive.svg)
+
+#### 12. Open Theme Builder with Elementor Pro
+
+Elementor Pro can visually replace the global header, footer, single templates, archives, and 404 page. Open **Templates → Theme Builder** and select the site part to design. Elementor Free users can skip this step.
+
+![Open Elementor Pro Theme Builder](docs/elementor/12-theme-builder.svg)
+
+#### 13. Apply display conditions carefully
+
+After designing a Theme Builder template, click **Publish** and choose where it appears. A site-wide header normally uses **Include → Entire Site**. Overlapping conditions can create duplicate headers or footers.
+
+![Set Elementor Theme Builder display conditions](docs/elementor/13-display-conditions.svg)
+
+#### 14. Publish and preview
+
+Click **Publish** or **Update**, then preview the public page in a private browser window. Test links, menus, images, keyboard focus, the contact path, and all intended screen sizes.
+
+![Publish, preview, and test the Elementor page](docs/elementor/14-publish-preview.svg)
+
+#### 15. Troubleshoot common issues
+
+For a duplicate header, review Theme Builder conditions. For a narrow page, select Elementor Full Width. For stale styling, use Elementor's current **Regenerate CSS & Data** action and clear every cache. For mobile overflow, inspect fixed widths, negative margins, and absolute positioning.
+
+![Troubleshoot common Elementor problems](docs/elementor/15-troubleshooting.svg)
+
+#### 16. Use a safe editing workflow
+
+Back up the files and database, edit on staging, test desktop and mobile, publish the approved change, and perform a final logged-out check on the live site.
+
+![Safe Elementor editing workflow](docs/elementor/16-safe-workflow.svg)
+
+For the full homepage recipe, image recommendations, detailed responsive checklist, dynamic-content notes, contact-form guidance, and expanded troubleshooting, continue with **[the complete illustrated Elementor manual](ELEMENTOR-README.md)**.
 
 ### Elementor Free
 
